@@ -45,19 +45,19 @@ export function Header({ data }: IProps) {
               href="/"
               className="text-sm font-medium text-foreground transition-colors hover:text-muted-foreground"
             >
-              Questions
+              Асуулт
             </Link>
             <Link
               href="/subjects"
               className="text-sm font-medium text-muted-foreground transition-colors hover:text-foreground"
             >
-              Subjects
+              Хичээл
             </Link>
             <Link
               href="/leaderboard"
               className="text-sm font-medium text-muted-foreground transition-colors hover:text-foreground"
             >
-              Leaderboard
+              Шилдэг оролцогчдын жагсаалт
             </Link>
           </nav>
         </div>
@@ -135,10 +135,10 @@ export function Header({ data }: IProps) {
             /* Sign In / Sign Up Buttons */
             <div className="hidden items-center gap-2 md:flex">
               <Button variant="ghost" asChild>
-                <Link href="/login">Log in</Link>
+                <Link href="/login">Нэвтрэх</Link>
               </Button>
               <Button asChild>
-                <Link href="/login?mode=signup">Sign up</Link>
+                <Link href="/login?mode=signup">Бүртгүүлэх</Link>
               </Button>
             </div>
           )}

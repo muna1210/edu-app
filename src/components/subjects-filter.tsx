@@ -23,52 +23,52 @@ interface Subject {
 }
 
 const subjects: Subject[] = [
-  { id: "all", name: "All", icon: null, count: 156 },
+  { id: "all", name: "Бүгд", icon: null, count: 156 },
   {
     id: "math",
-    name: "Mathematics",
+    name: "Математик",
     icon: <Calculator className="h-3.5 w-3.5" />,
     count: 45,
   },
   {
     id: "physics",
-    name: "Physics",
+    name: "Физик",
     icon: <Atom className="h-3.5 w-3.5" />,
     count: 32,
   },
   {
     id: "chemistry",
-    name: "Chemistry",
+    name: "Хими",
     icon: <FlaskConical className="h-3.5 w-3.5" />,
     count: 28,
   },
   {
     id: "biology",
-    name: "Biology",
+    name: "Биолог",
     icon: <Leaf className="h-3.5 w-3.5" />,
     count: 21,
   },
   {
     id: "history",
-    name: "History",
+    name: "Түүх",
     icon: <BookText className="h-3.5 w-3.5" />,
     count: 15,
   },
   {
     id: "english",
-    name: "English",
+    name: "Англи хэл",
     icon: <PenTool className="h-3.5 w-3.5" />,
     count: 12,
   },
   {
     id: "geography",
-    name: "Geography",
+    name: "Газар зүй",
     icon: <Globe2 className="h-3.5 w-3.5" />,
     count: 8,
   },
   {
     id: "cs",
-    name: "Computer Science",
+    name: "Мэдээлэл зүй",
     icon: <Code2 className="h-3.5 w-3.5" />,
     count: 19,
   },

@@ -39,7 +39,7 @@ const leaderboardData = [
     streak: 45,
     answers: 234,
     acceptedAnswers: 189,
-    badge: "Math Guru",
+    badge: "Математикийн мастер",
   },
   {
     id: "2",
@@ -51,7 +51,7 @@ const leaderboardData = [
     streak: 28,
     answers: 156,
     acceptedAnswers: 98,
-    badge: "Rising Star",
+    badge: "Үлэг Гүрвэл",
   },
   {
     id: "3",
@@ -63,7 +63,7 @@ const leaderboardData = [
     streak: 21,
     answers: 142,
     acceptedAnswers: 87,
-    badge: "Helper",
+    badge: "Туслагч",
   },
   {
     id: "4",
@@ -75,7 +75,7 @@ const leaderboardData = [
     streak: 15,
     answers: 189,
     acceptedAnswers: 156,
-    badge: "Science Expert",
+    badge: "Шинжлэх ухааны мэргэжилтэн",
   },
   {
     id: "5",
@@ -87,7 +87,7 @@ const leaderboardData = [
     streak: 12,
     answers: 98,
     acceptedAnswers: 67,
-    badge: "Scholar",
+    badge: "Дэгдээхэй",
   },
   {
     id: "6",
@@ -99,7 +99,7 @@ const leaderboardData = [
     streak: 9,
     answers: 87,
     acceptedAnswers: 54,
-    badge: "Scholar",
+    badge: "Дэгдээхэй",
   },
   {
     id: "7",
@@ -111,7 +111,7 @@ const leaderboardData = [
     streak: 18,
     answers: 145,
     acceptedAnswers: 112,
-    badge: "History Buff",
+    badge: "",
   },
   {
     id: "8",
@@ -123,7 +123,7 @@ const leaderboardData = [
     streak: 7,
     answers: 76,
     acceptedAnswers: 45,
-    badge: "Learner",
+    badge: "Суралцагч",
   },
   {
     id: "9",
@@ -135,7 +135,7 @@ const leaderboardData = [
     streak: 5,
     answers: 65,
     acceptedAnswers: 38,
-    badge: "Learner",
+    badge: "Суралцагч",
   },
   {
     id: "10",
@@ -147,7 +147,7 @@ const leaderboardData = [
     streak: 4,
     answers: 58,
     acceptedAnswers: 32,
-    badge: "Learner",
+    badge: "Суралцагч",
   },
 ];
 
@@ -170,9 +170,9 @@ export default function LeaderboardPage() {
 
       <main className="mx-auto max-w-5xl px-4 py-6 lg:px-8">
         <div className="mb-8 text-center">
-          <h1 className="mb-2 text-3xl font-bold">Leaderboard</h1>
+          <h1 className="mb-2 text-3xl font-bold">Шилдэг оролцогчид</h1>
           <p className="text-muted-foreground">
-            Top contributors helping students learn and grow
+            Оюутнуудад суралцах, хөгжихөд тусалж буй шилдэг оролцогчид
           </p>
         </div>
 
@@ -199,7 +199,7 @@ export default function LeaderboardPage() {
               <p className="text-lg font-bold text-foreground">
                 {leaderboardData[1].points.toLocaleString()}
               </p>
-              <p className="text-xs text-muted-foreground">points</p>
+              <p className="text-xs text-muted-foreground">Оноо</p>
             </Card>
           </div>
 
@@ -229,7 +229,7 @@ export default function LeaderboardPage() {
               <p className="text-2xl font-bold text-foreground">
                 {leaderboardData[0].points.toLocaleString()}
               </p>
-              <p className="text-xs text-muted-foreground">points</p>
+              <p className="text-xs text-muted-foreground">Оноо</p>
               <Badge className="mt-2 bg-amber-500 text-white">
                 {leaderboardData[0].badge}
               </Badge>
@@ -257,7 +257,7 @@ export default function LeaderboardPage() {
               <p className="text-lg font-bold text-foreground">
                 {leaderboardData[2].points.toLocaleString()}
               </p>
-              <p className="text-xs text-muted-foreground">points</p>
+              <p className="text-xs text-muted-foreground">Оноо</p>
             </Card>
           </div>
         </div>
@@ -265,9 +265,9 @@ export default function LeaderboardPage() {
         {/* Tabs */}
         <Tabs defaultValue="all" className="w-full">
           <TabsList className="mb-4 w-full justify-start">
-            <TabsTrigger value="all">All Time</TabsTrigger>
-            <TabsTrigger value="weekly">This Week</TabsTrigger>
-            <TabsTrigger value="monthly">This Month</TabsTrigger>
+            <TabsTrigger value="all">Бүх цаг үеийн</TabsTrigger>
+            <TabsTrigger value="weekly">Энэ долоо хоног</TabsTrigger>
+            <TabsTrigger value="monthly">Энэ сар</TabsTrigger>
           </TabsList>
 
           <TabsContent value="all" className="space-y-3">
@@ -306,7 +306,7 @@ export default function LeaderboardPage() {
                           className="h-5 border-amber-500 bg-amber-50 px-1.5 text-amber-700"
                         >
                           <GraduationCap className="mr-0.5 h-3 w-3" />
-                          Teacher
+                          Багш
                         </Badge>
                       )}
                       <Badge variant="secondary" className="text-xs">
@@ -316,15 +316,15 @@ export default function LeaderboardPage() {
                     <div className="mt-1 flex flex-wrap items-center gap-4 text-sm text-muted-foreground">
                       <span className="flex items-center gap-1">
                         <Flame className="h-4 w-4 text-orange-500" />
-                        {user.streak} day streak
+                        {user.streak} өдрийн идэвх
                       </span>
                       <span className="flex items-center gap-1">
                         <MessageCircle className="h-4 w-4" />
-                        {user.answers} answers
+                        {user.answers} хариулт
                       </span>
                       <span className="flex items-center gap-1">
                         <CheckCircle2 className="h-4 w-4 text-green-600" />
-                        {user.acceptedAnswers} accepted
+                        {user.acceptedAnswers} зөв хариулт
                       </span>
                     </div>
                   </div>
@@ -333,7 +333,7 @@ export default function LeaderboardPage() {
                       <Zap className="h-5 w-5 text-amber-500" />
                       {user.points.toLocaleString()}
                     </div>
-                    <div className="text-xs text-muted-foreground">points</div>
+                    <div className="text-xs text-muted-foreground">Оноо</div>
                   </div>
                 </div>
               </Card>
@@ -344,7 +344,7 @@ export default function LeaderboardPage() {
             <Card className="p-8 text-center">
               <Trophy className="mx-auto mb-4 h-12 w-12 text-muted-foreground" />
               <p className="text-muted-foreground">
-                Weekly rankings reset every Monday
+                Долоо хоног бүрийн 1дэхь өдөр шинэчлэгдэх
               </p>
             </Card>
           </TabsContent>
@@ -353,7 +353,7 @@ export default function LeaderboardPage() {
             <Card className="p-8 text-center">
               <Trophy className="mx-auto mb-4 h-12 w-12 text-muted-foreground" />
               <p className="text-muted-foreground">
-                Monthly rankings reset on the 1st
+                Сар бүрийн 1нд шинэчлэгдэх
               </p>
             </Card>
           </TabsContent>

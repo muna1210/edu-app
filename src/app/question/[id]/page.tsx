@@ -279,7 +279,7 @@ export default function QuestionPage() {
                           )}
                         </div>
                         <span className="text-xs text-muted-foreground">
-                          {questionData.author.points.toLocaleString()} points
+                          {questionData.author.points.toLocaleString()} Oноо
                         </span>
                       </div>
                     </div>
@@ -312,7 +312,7 @@ export default function QuestionPage() {
 
             {/* Add Answer */}
             <Card className="border-border bg-card p-6">
-              <h3 className="mb-4 text-lg font-semibold">Your Answer</h3>
+              <h3 className="mb-4 text-lg font-semibold">Танй хариулт</h3>
               <Textarea
                 placeholder="Write your answer here... Be detailed and helpful!"
                 className="mb-4 min-h-[150px]"
@@ -322,7 +322,7 @@ export default function QuestionPage() {
               <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
                 <div className="flex items-center gap-2 text-sm text-muted-foreground">
                   <Zap className="h-4 w-4 text-amber-500" />
-                  <span>Earn 10 points for answering, 25 if accepted!</span>
+                  <span>Хариулснаар 10 оноо, зөв бол 25 оноо авна!</span>
                 </div>
                 <Button
                   className="gap-2"
@@ -330,7 +330,7 @@ export default function QuestionPage() {
                   disabled={!answerContent.trim()}
                 >
                   <Send className="h-4 w-4" />
-                  Post Answer
+                  Хариулт оруулах
                 </Button>
               </div>
             </Card>

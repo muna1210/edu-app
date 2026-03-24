@@ -33,7 +33,7 @@ export function LeaderboardSidebar({ users }: LeaderboardSidebarProps) {
       <CardHeader className="pb-3">
         <CardTitle className="flex items-center gap-2 text-lg">
           <Trophy className="h-5 w-5 text-amber-500" />
-          Top Contributors
+          Шилдэг оролцогчид
         </CardTitle>
       </CardHeader>
       <CardContent className="space-y-3">
@@ -69,7 +69,7 @@ export function LeaderboardSidebar({ users }: LeaderboardSidebarProps) {
                 )}
               </div>
               <span className="text-xs text-muted-foreground">
-                {user.points.toLocaleString()} points
+                {user.points.toLocaleString()} Оноо
               </span>
             </div>
           </div>

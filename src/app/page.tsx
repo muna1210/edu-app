@@ -59,10 +59,10 @@ const leaderboardUsers = [
 const questions = [
   {
     id: "1",
-    title: "How do I solve this quadratic equation: x² + 5x + 6 = 0?",
+    title: "Энэ квадрат тэгшитгэлийг яаж бодох вэ: x² + 5x + 6 = 0?",
     content:
-      "I'm trying to factor it but I keep getting stuck. I know the answer should have two solutions but I can't figure out which numbers multiply to 6 and add to 5.",
-    subject: "Mathematics",
+      "Би үүнийг задлах гэж оролдож байгаа ч гацаж байна. Хоёр шийд гарах ёстойг мэднэ, гэхдээ 6-г үржүүлж, 5-ыг нэмдэг тоог олж чадахгүй байна.",
+    subject: "Математик",
     subjectColor: "blue",
     author: {
       name: "Jamie Wilson",
@@ -72,14 +72,14 @@ const questions = [
     votes: 24,
     answers: 5,
     hasAcceptedAnswer: true,
-    createdAt: "2 hours ago",
+    createdAt: "2 цагийн өмнө",
   },
   {
     id: "2",
-    title: "What's the difference between mitosis and meiosis?",
+    title: "Митоз ба мейозын ялгаа юу вэ?",
     content:
-      "I understand that both are types of cell division but I'm confused about when each one occurs and what makes them different. Can someone explain in simple terms?",
-    subject: "Biology",
+      "Би эдгээр нь хоёр төрлийн эсийн хуваагдал гэдгийг мэднэ, гэхдээ аль нь хэзээ явагддаг болон юугаараа өөр болохыг ойлгохгүй байна. Хэн нэгэн энгийнээр тайлбарлаж өгч болох уу?",
+    subject: "Биолог",
     subjectColor: "green",
     author: {
       name: "Taylor Brown",
@@ -89,14 +89,14 @@ const questions = [
     votes: 18,
     answers: 3,
     hasAcceptedAnswer: false,
-    createdAt: "4 hours ago",
+    createdAt: "4 цагийн өмнө",
   },
   {
     id: "3",
-    title: "Can someone explain Newton's Third Law with real-world examples?",
+    title: "Ньютонгийн гуравдугаар хууль буюу “үйлдэл ба эсэргүүцэл” хуулийг жишээтэйгээр энгийнээр тайлбарлаж өгч болох уу?",
     content:
-      "I get that every action has an equal and opposite reaction, but I'm having trouble visualizing this in everyday situations. What are some good examples?",
-    subject: "Physics",
+      "Би бүх үйлдэлд тэнцүү ба эсрэг үйлдэл үүсдэг гэдгийг ойлгож байна, гэхдээ үүнийг өдөр тутмын амьдралд хэрхэн илэрдэгийг төсөөлж чадахгүй байна. Аль жишээнүүдийг тайлбарлахад тохиромжтой вэ?",
+    subject: "Физик",
     subjectColor: "indigo",
     author: {
       name: "Dr. Sarah Miller",
@@ -106,14 +106,14 @@ const questions = [
     votes: 42,
     answers: 8,
     hasAcceptedAnswer: true,
-    createdAt: "6 hours ago",
+    createdAt: "6 цагийн өмнө",
   },
   {
     id: "4",
-    title: "What were the main causes of World War I?",
+    title: "Нэгдүгээр дайны гол шалтгаанууд юу байсан бэ?",
     content:
-      "I have an essay due next week and I need to understand the political and social factors that led to WWI. What were the key triggers?",
-    subject: "History",
+      "Надад дараа долоо хоногт эссэ өгөх учраас WWI-д хүргэсэн улс төр, нийгмийн хүчин зүйлсийг ойлгох хэрэгтэй байна. Үүнд гол өдөөгч хүчин зүйлс юу байсан бэ?",
+    subject: "Түүх",
     subjectColor: "amber",
     author: {
       name: "Chris Anderson",
@@ -123,14 +123,14 @@ const questions = [
     votes: 15,
     answers: 4,
     hasAcceptedAnswer: true,
-    createdAt: "8 hours ago",
+    createdAt: "8 цагийн өмнө",
   },
   {
     id: "5",
-    title: "How do I balance this chemical equation: Fe + O₂ → Fe₂O₃?",
+    title: "Энэ химийн тэгшлэлийг хэрхэн тэнцвэржүүлэх вэ: Fe + O₂ → Fe₂O₃?",
     content:
-      "I've been trying to balance this equation for my homework but I can't get the numbers right. What's the step-by-step process?",
-    subject: "Chemistry",
+      "Гэрийн даалгавраа хийх гэж энэ тэгшлэлийг тэнцвэржүүлэх гэж оролдож байгаа ч тоонуудыг зөв тааруулж чадахгүй байна. Алхам бүрийг тайлбарласан процессийг үзүүлж өгч болох уу?",
+    subject: "Хими",
     subjectColor: "green",
     author: {
       name: "Morgan Lee",
@@ -140,14 +140,14 @@ const questions = [
     votes: 21,
     answers: 6,
     hasAcceptedAnswer: true,
-    createdAt: "12 hours ago",
+    createdAt: "12 цагийн өмнө",
   },
   {
     id: "6",
-    title: "What's the difference between 'affect' and 'effect'?",
+    title: "“Affect” ба “Effect” үгийн ялгаа юу вэ?",
     content:
-      "I always mix these two up when writing essays. Can someone give me a clear explanation and some examples of when to use each one?",
-    subject: "English",
+      "Би эдгээрийг эссэ бичихдээ үргэлж андуурдаг. Аль үгийг хэзээ ашиглах ёстойг тодорхой тайлбарлаж, жишээ үзүүлж өгч болох уу?",
+    subject: "Англи Хэл",
     subjectColor: "rose",
     author: {
       name: "Jordan Martinez",
@@ -157,14 +157,14 @@ const questions = [
     votes: 31,
     answers: 7,
     hasAcceptedAnswer: true,
-    createdAt: "1 day ago",
+    createdAt: "1 өдрийн өмнө",
   },
   {
     id: "7",
-    title: "How do I implement a binary search algorithm in Python?",
+    title: "Python-д бинар хайлтын алгоритмыг хэрхэн хэрэгжүүлэх вэ?",
     content:
-      "I understand the concept of binary search but I'm struggling with the implementation. Can someone show me the code with comments explaining each step?",
-    subject: "Computer Science",
+      "Бинар хайлтын ойлголтыг би ойлгож байна, гэхдээ үүнийг кодоор хэрэгжүүлэхэд хүндрэлтэй байна. Хэн нэгэн алхам бүрийг тайлбарласан кодыг үзүүлж өгөх үү?",
+    subject: "Мэдээлэл зүй",
     subjectColor: "slate",
     author: {
       name: "Riley Kim",
@@ -174,7 +174,7 @@ const questions = [
     votes: 28,
     answers: 5,
     hasAcceptedAnswer: false,
-    createdAt: "1 day ago",
+    createdAt: "1 өдрийн өмнө",
   },
 ];
 
@@ -208,7 +208,7 @@ export default function HomePage() {
               <div className="relative flex-1 sm:max-w-md">
                 <Search className="absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" />
                 <Input
-                  placeholder="Search questions..."
+                  placeholder="Асуулт хайх..."
                   className="pl-9"
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
@@ -226,9 +226,9 @@ export default function HomePage() {
             {/* Tabs */}
             <Tabs value={activeTab} onValueChange={setActiveTab}>
               <TabsList>
-                <TabsTrigger value="latest">Latest</TabsTrigger>
-                <TabsTrigger value="popular">Popular</TabsTrigger>
-                <TabsTrigger value="unanswered">Unanswered</TabsTrigger>
+                <TabsTrigger value="latest">Сүүлд нэмэгдсэн</TabsTrigger>
+                <TabsTrigger value="popular">Түгээмэл</TabsTrigger>
+                <TabsTrigger value="unanswered">Хариулaaгүй</TabsTrigger>
               </TabsList>
             </Tabs>
 
@@ -245,8 +245,7 @@ export default function HomePage() {
               ) : (
                 <div className="rounded-lg border border-border bg-card p-8 text-center">
                   <p className="text-muted-foreground">
-                    No questions found. Try adjusting your filters or search
-                    query.
+                    Асуулт олдсонгүй, хайлтаа өөрчилж үзнэ үү.
                   </p>
                 </div>
               )}
@@ -268,8 +267,8 @@ export default function HomePage() {
               acceptedAnswers={32}
               upvotesReceived={156}
               nextRankPoints={3000}
-              currentRank="Scholar"
-              nextRank="Expert"
+              currentRank="Дэгдээхэй"
+              nextRank="Үлэг Гүрвэл"
             />
 
             <LeaderboardSidebar users={leaderboardUsers} />

@@ -98,12 +98,12 @@ export function AnswerCard({
                       className="h-5 border-amber-500 bg-amber-50 px-1.5 text-amber-700"
                     >
                       <GraduationCap className="mr-0.5 h-3 w-3" />
-                      Teacher
+                      Багш
                     </Badge>
                   )}
                 </div>
                 <span className="text-xs text-muted-foreground">
-                  {answer.author.points.toLocaleString()} points
+                  {answer.author.points.toLocaleString()} Оноо
                 </span>
               </div>
             </div>
@@ -121,7 +121,7 @@ export function AnswerCard({
                   onClick={onAccept}
                 >
                   <CheckCircle2 className="h-4 w-4" />
-                  Accept
+                  Зөвшөөрөгдсөн
                 </Button>
               )}
             </div>

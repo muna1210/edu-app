@@ -24,17 +24,19 @@ import {
 import { Plus, Zap } from "lucide-react";
 
 const subjects = [
-  "Mathematics",
-  "Physics",
-  "Chemistry",
-  "Biology",
-  "History",
-  "English",
-  "Geography",
-  "Computer Science",
+  "Математик",
+  "Физик",
+  "Хими",
+  "Биолог",
+  "Түүх",
+  "Англи хэл",
+  "Газар зүй",
+  "Мэдээлэл зүй",
 ];
 
 export function AskQuestionModal() {
+
+
   const [open, setOpen] = useState(false);
   const [title, setTitle] = useState("");
   const [content, setContent] = useState("");
@@ -54,20 +56,19 @@ export function AskQuestionModal() {
       <DialogTrigger asChild>
         <Button className="gap-2">
           <Plus className="h-4 w-4" />
-          Ask Question
+          Асуулт Асуух
         </Button>
       </DialogTrigger>
       <DialogContent className="sm:max-w-[600px]">
         <DialogHeader>
-          <DialogTitle className="text-xl">Ask a Question</DialogTitle>
+          <DialogTitle className="text-xl">Асуулт Асуух</DialogTitle>
           <DialogDescription>
-            Get help from teachers and fellow students. Be specific and include
-            all relevant details.
+            Багш нар болон хамт суралцагчдаас тусламж аваарай. Асуултаа тодорхой бичиж, холбогдох бүх мэдээллийг оруулна уу.
           </DialogDescription>
         </DialogHeader>
         <div className="grid gap-4 py-4">
           <div className="grid gap-2">
-            <Label htmlFor="subject">Subject</Label>
+            <Label htmlFor="subject">Хичээл</Label>
             <Select value={subject} onValueChange={setSubject}>
               <SelectTrigger>
                 <SelectValue placeholder="Select a subject" />
@@ -82,19 +83,19 @@ export function AskQuestionModal() {
             </Select>
           </div>
           <div className="grid gap-2">
-            <Label htmlFor="title">Question Title</Label>
+            <Label htmlFor="title">Асуултын нэр</Label>
             <Input
               id="title"
-              placeholder="e.g., How do I solve quadratic equations?"
+              placeholder="Жишээ нь: Квадрат тэгшитгэлийг хэрхэн бодох вэ?"
               value={title}
               onChange={(e) => setTitle(e.target.value)}
             />
           </div>
           <div className="grid gap-2">
-            <Label htmlFor="content">Details</Label>
+            <Label htmlFor="content">Тайлбар</Label>
             <Textarea
               id="content"
-              placeholder="Provide more context, what you've tried, and where you're stuck..."
+              placeholder="Асуудлынхаа талаар илүү их мэдээлэл өгч, өмнө нь хийсэн оролдлого болон ойлгоход хүндрэлтэй байгаа хэсгээ тодорхой дурдана уу."
               className="min-h-[150px]"
               value={content}
               onChange={(e) => setContent(e.target.value)}
@@ -104,10 +105,10 @@ export function AskQuestionModal() {
         <DialogFooter className="flex-col gap-3 sm:flex-row">
           <div className="flex items-center gap-2 text-sm text-muted-foreground">
             <Zap className="h-4 w-4 text-amber-500" />
-            <span>Earn 5 points for asking a question</span>
+            <span>Асуулт асууснаар 5 оноо авах боломжтой.</span>
           </div>
           <Button onClick={handleSubmit} disabled={!title || !subject}>
-            Post Question
+          Асуулт нийтлэх
           </Button>
         </DialogFooter>
       </DialogContent>

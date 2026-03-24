@@ -35,14 +35,14 @@ interface QuestionCardProps {
 }
 
 const subjectColors: Record<string, string> = {
-  Mathematics: "bg-blue-100 text-blue-700",
-  Physics: "bg-indigo-100 text-indigo-700",
-  Chemistry: "bg-green-100 text-green-700",
-  Biology: "bg-emerald-100 text-emerald-700",
-  History: "bg-amber-100 text-amber-700",
-  English: "bg-rose-100 text-rose-700",
-  Geography: "bg-teal-100 text-teal-700",
-  "Computer Science": "bg-slate-100 text-slate-700",
+  Математик: "bg-blue-100 text-blue-700",
+  Физик: "bg-indigo-100 text-indigo-700",
+  Хими: "bg-green-100 text-green-700",
+  Биолог: "bg-emerald-100 text-emerald-700",
+  Түүх: "bg-amber-100 text-amber-700",
+  "Англи Хэл": "bg-rose-100 text-rose-700",
+  "Газар зүй": "bg-teal-100 text-teal-700",
+  "Мэдээлэл зүй": "bg-slate-100 text-slate-700",
 };
 
 export function QuestionCard({ question, onVote }: QuestionCardProps) {
@@ -84,7 +84,7 @@ export function QuestionCard({ question, onVote }: QuestionCardProps) {
                   className="bg-green-100 text-green-700"
                 >
                   <CheckCircle2 className="mr-1 h-3 w-3" />
-                  Solved
+                  Бодогдсон
                 </Badge>
               )}
             </div>
@@ -116,7 +116,7 @@ export function QuestionCard({ question, onVote }: QuestionCardProps) {
                     className="h-5 border-amber-500 bg-amber-50 px-1.5 text-amber-700"
                   >
                     <GraduationCap className="mr-0.5 h-3 w-3" />
-                    Teacher
+                    Багш
                   </Badge>
                 )}
               </div>
